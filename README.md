@@ -1,0 +1,2 @@
+# Portfolio-11-Projets-Territoriaux-70-P-9-interactif
+Ce portfolio est un outil de pilotage stratégique et de communication. Il centralise l'ensemble des projets récurrents conçus pour répondre aux problématiques d'emploi du secteur industriel en Haute-Saône. Chaque projet représente une action clé de notre stratégie territoriale, visant à dynamiser l'emploi et à renforcer les partenariats locaux.
